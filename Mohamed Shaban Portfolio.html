@@ -1,0 +1,279 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Mohamed Shaban Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: single column, wide hero with a sample Odoo model beside the intro, then dense ledger-style sections. */
+:root{
+  --bg:#f6f5f8; --surface:#ffffff; --fg:#1d1a22; --muted:#5f5a69; --line:#dcd8e3;
+  --accent:#714b67; --accent-soft:#eadff0; --code-bg:#1f1a26; --code-fg:#e8e2ef; --code-dim:#9d93ab; --code-hl:#e9b8d6;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#16131b; --surface:#1f1b27; --fg:#efecf3; --muted:#a39dae; --line:#363043;
+  --accent:#d9a6c8; --accent-soft:#33283a; --code-bg:#0f0d13; --code-fg:#e8e2ef; --code-dim:#8b8298; --code-hl:#e9b8d6; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16131b; --surface:#1f1b27; --fg:#efecf3; --muted:#a39dae; --line:#363043;
+  --accent:#d9a6c8; --accent-soft:#33283a; --code-bg:#0f0d13; --code-fg:#e8e2ef; --code-dim:#8b8298; --code-hl:#e9b8d6; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.6 var(--body);
+  padding-block:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;padding:18px 0;font:500 13px var(--mono);letter-spacing:.04em;text-transform:uppercase}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--accent)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;padding:36px 0 56px;align-items:center}
+.eyebrow{font:500 13px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+h1{font-size:clamp(40px,7vw,68px);font-weight:700;letter-spacing:-.02em}
+.role{font:500 clamp(17px,2.4vw,21px)/1.4 var(--body);margin:16px 0 18px}
+.lede{color:var(--muted);max-width:56ch;margin:0 0 24px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border:1px solid var(--accent);border-radius:6px;font:500 14px var(--body);text-decoration:none;color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--bg)}
+.btn:hover{background:var(--accent-soft);color:var(--fg)}
+.btn.primary:hover{background:var(--accent);opacity:.9;color:var(--bg)}
+.code{background:var(--code-bg);color:var(--code-fg);border-radius:10px;overflow:hidden;min-width:0}
+.code-head{display:flex;justify-content:space-between;gap:10px;padding:10px 16px;border-bottom:1px solid #ffffff1a;font:400 12px var(--mono);color:var(--code-dim)}
+.code pre{margin:0;padding:16px;overflow-x:auto;font:400 13px/1.7 var(--mono)}
+.k{color:var(--code-hl)}.c{color:var(--code-dim)}
+section{padding:48px 0;border-top:1px solid var(--line)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:28px}
+h2{font-size:clamp(26px,4vw,36px);font-weight:700}
+.sec-head span{font:400 13px var(--mono);color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}
+.fact{padding:20px;border-right:1px solid var(--line)}
+.fact:last-child{border-right:0}
+.fact b{display:block;font:700 34px/1 var(--display);margin-bottom:8px}
+.fact span{color:var(--muted);font-size:14px}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 32px;padding:24px 0;border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:0}
+.when{font:500 13px var(--mono);color:var(--muted);padding-top:4px}
+.job h3{font-size:21px;margin-bottom:2px}
+.co{color:var(--accent);font-weight:600;margin:0 0 12px}
+ul{margin:0;padding-left:20px}
+li{margin:0 0 6px;max-width:72ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card.lead{grid-column:1/-1;border-color:var(--accent)}
+.card h3{font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tag{font:400 12px var(--mono);padding:3px 8px;border-radius:4px;background:var(--accent-soft);color:var(--fg)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.skills h3{font:500 13px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.skills p{margin:0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px}
+.two h3{font-size:19px;margin-bottom:10px}
+.contact{display:flex;flex-direction:column;gap:10px}
+.row{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.row b{font:500 13px var(--mono);color:var(--muted);min-width:80px}
+.row code{font:400 15px var(--mono);overflow-wrap:anywhere}
+.copy{font:500 12px var(--mono);padding:4px 10px;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:5px;cursor:pointer}
+.copy:hover{border-color:var(--accent)}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font:400 13px var(--mono)}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;gap:28px}
+  .job{grid-template-columns:1fr}
+  .fact{border-right:0;border-bottom:1px solid var(--line)}
+  .fact:last-child{border-bottom:0}
+}
+</style>
+
+<div class="wrap">
+  <nav aria-label="Sections">
+    <a href="#work">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Software Engineer · Odoo · Python</p>
+      <h1>Mohamed Shaban Salama</h1>
+      <p class="role">Odoo developer and backend engineer with 5 years of experience building custom ERP systems, integrations and large database migrations.</p>
+      <p class="lede">I turn business requirements into reliable Odoo modules, reports and APIs, and I lead the developers who ship them. My work spans banking, cinema, construction, manufacturing, healthcare and property management.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="code" aria-label="Sample Odoo model, shown as an example of the kind of code I write">
+      <div class="code-head"><span>models/property_unit.py</span><span>sample</span></div>
+<pre><span class="k">from</span> odoo <span class="k">import</span> api, fields, models
+
+<span class="k">class</span> PropertyUnit(models.Model):
+    _name = <span class="k">"property.unit"</span>
+    _description = <span class="k">"Property Unit"</span>
+
+    name = fields.Char(required=<span class="k">True</span>)
+    rent = fields.Monetary()
+    state = fields.Selection([
+        (<span class="k">"available"</span>, <span class="k">"Available"</span>),
+        (<span class="k">"rented"</span>, <span class="k">"Rented"</span>),
+    ], default=<span class="k">"available"</span>)
+
+    <span class="c"># business rules live in the model</span>
+    <span class="k">def</span> action_rent(self):
+        self.write({<span class="k">"state"</span>: <span class="k">"rented"</span>})</pre>
+    </div>
+  </header>
+
+  <div class="facts" aria-label="At a glance">
+    <div class="fact"><b>5 years</b><span>Odoo and backend development</span></div>
+    <div class="fact"><b>~2 TB</b><span>Odoo database migrated</span></div>
+    <div class="fact"><b>6</b><span>Industries delivered for</span></div>
+    <div class="fact"><b>Team lead</b><span>Developers mentored, code reviewed</span></div>
+  </div>
+
+  <section id="work">
+    <div class="sec-head"><h2>Experience</h2><span>2021 – present</span></div>
+    <article class="job">
+      <div class="when">Feb 2026 – Present</div>
+      <div>
+        <h3>Senior Odoo Technical Consultant / Team Leader</h3>
+        <p class="co">Business Cube</p>
+        <ul>
+          <li>Lead design, development and delivery of custom Odoo solutions for clients across several industries, from requirements to post-deployment support.</li>
+          <li>Manage a team of Odoo developers through code reviews and mentoring.</li>
+          <li>Work on Odoo migrations of a database of about 2 TB: PostgreSQL optimization, performance tuning and data integrity.</li>
+          <li>Build REST API integrations, including a fingerprint API for a banking system, and work with Apache Kafka on event-driven projects.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="job">
+      <div class="when">2024 – 2026</div>
+      <div>
+        <h3>Team Leader, Odoo Development</h3>
+        <p class="co">ITSS</p>
+        <ul>
+          <li>Promoted to lead a team of Odoo developers delivering custom ERP solutions for diverse clients.</li>
+          <li>Managed timelines, resources and deliverables for on-time releases.</li>
+          <li>Promoted modular architecture, reusable code and performance optimization; introduced agile methods.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="job">
+      <div class="when">2021 – 2023</div>
+      <div>
+        <h3>Odoo Developer</h3>
+        <p class="co">ITSS</p>
+        <ul>
+          <li>Designed, developed and customized Odoo modules for client-specific requirements.</li>
+          <li>Integrated third-party applications using REST APIs and web services.</li>
+          <li>Debugged existing modules, ran unit tests and wrote technical documentation and user manuals.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section id="projects">
+    <div class="sec-head"><h2>Projects</h2><span>Selected work</span></div>
+    <div class="grid">
+      <article class="card lead">
+        <h3>Property Management System</h3>
+        <p>A custom Odoo module for managing properties, tenants, leases and maintenance requests, with its own website. Rent reminders and late-fee calculations are automated to improve collection.</p>
+        <div class="tags"><span class="tag">Odoo</span><span class="tag">Python</span><span class="tag">QWeb</span><span class="tag">Website</span></div>
+      </article>
+      <article class="card">
+        <h3>Large-Scale Odoo Migration</h3>
+        <p>Migration of an enterprise database of about 2 TB, covering data integrity, PostgreSQL optimization and performance.</p>
+        <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">Migration</span><span class="tag">Performance</span></div>
+      </article>
+      <article class="card">
+        <h3>Banking System, Saudi Arabia</h3>
+        <p>Worked on a banking system for Barq in Saudi Arabia and built the fingerprint API it uses.</p>
+        <div class="tags"><span class="tag">REST API</span><span class="tag">Biometrics</span><span class="tag">Python</span></div>
+      </article>
+      <article class="card">
+        <h3>Cinema Management System</h3>
+        <p>A system built for Cinema House in Riyadh.</p>
+        <div class="tags"><span class="tag">Odoo</span><span class="tag">Python</span></div>
+      </article>
+      <article class="card">
+        <h3>Apache Kafka Project</h3>
+        <p>Event-driven architecture with message streaming and asynchronous processing for system integration.</p>
+        <div class="tags"><span class="tag">Kafka</span><span class="tag">Event-driven</span></div>
+      </article>
+      <article class="card">
+        <h3>Construction System</h3>
+        <p>A custom business system for a construction company.</p>
+        <div class="tags"><span class="tag">Odoo</span><span class="tag">Python</span></div>
+      </article>
+      <article class="card">
+        <h3>Autism Center System</h3>
+        <p>A management system built for an autism center.</p>
+        <div class="tags"><span class="tag">Odoo</span><span class="tag">Python</span></div>
+      </article>
+      <article class="card">
+        <h3>Red Brick Manufacturing</h3>
+        <p>A system for a red brick manufacturing operation.</p>
+        <div class="tags"><span class="tag">Odoo</span><span class="tag">Manufacturing</span></div>
+      </article>
+      <article class="card">
+        <h3>Custom HR Module</h3>
+        <p>Employee records, attendance and payroll, integrated with existing Odoo applications.</p>
+        <div class="tags"><span class="tag">Odoo</span><span class="tag">HR</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="sec-head"><h2>Skills</h2><span>Tools I use daily</span></div>
+    <div class="skills">
+      <div><h3>Languages</h3><p>Python, SQL, XML, JavaScript, Dart</p></div>
+      <div><h3>Odoo</h3><p>Module development and customization, ORM, QWeb and PDF reports, workflows, Odoo.sh, Odoo Online, Studio</p></div>
+      <div><h3>Data and messaging</h3><p>PostgreSQL, database optimization, large-scale migration, Apache Kafka</p></div>
+      <div><h3>Integration</h3><p>REST APIs, third-party systems, fingerprint API</p></div>
+      <div><h3>Tools</h3><p>Git, GitHub, Docker, Linux (Ubuntu), Windows</p></div>
+      <div><h3>Practice</h3><p>Testing and debugging, code review, technical documentation, agile delivery, mentoring</p></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="two">
+      <div>
+        <h3>Education</h3>
+        <p><b>Bachelor of Computers and Artificial Intelligence</b><br>Computer Science, Beni-Suef University, 2021<br>Very Good, GPA 3.09</p>
+      </div>
+      <div>
+        <h3>Certifications</h3>
+        <ul>
+          <li>Complete Python Programming</li>
+          <li>Programming for Everybody, Coursera</li>
+          <li>SQL Programming Essentials, 2022</li>
+          <li>Dart Programming with Null Safety</li>
+          <li>4th Annual Student Research Competition, American University in the Emirates</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="sec-head"><h2>Contact</h2><span>Open to Odoo, Python and backend roles</span></div>
+    <div class="contact">
+      <div class="row"><b>Email</b><code id="mail">muahmmedshabansalama153@gmail.com</code><button class="copy" data-target="mail" type="button">Copy</button></div>
+      <div class="row"><b>LinkedIn</b><a href="https://www.linkedin.com/in/muhammed-shaban-29a4a8204/" rel="noopener">linkedin.com/in/muhammed-shaban-29a4a8204</a></div>
+      <div class="row"><b>Location</b><span>Cairo, Egypt</span></div>
+    </div>
+  </section>
+
+  <footer>Mohamed Shaban Salama · Software Engineer</footer>
+</div>
+
+<script>
+document.querySelectorAll('.copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var el=document.getElementById(b.dataset.target), txt=el.textContent;
+    function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)}
+    function fallback(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected'}
+    try{navigator.clipboard.writeText(txt).then(done,fallback)}catch(e){fallback()}
+  });
+});
+</script>
+
+</body></html>
